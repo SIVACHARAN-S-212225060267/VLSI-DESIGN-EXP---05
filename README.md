@@ -99,6 +99,11 @@ Digital waveform (1 ns per character, ▔ = 1, ▁ = 0)
   QB ▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔▔
 ```
 
+### Simulated waveform
+![Simulated waveform](images/waveform.png)
+
+*Generated from the simulation data in this repository (`simulation_output.txt`, ngspice).*
+
 ## Results
 1. The 6T SRAM cell was designed using Synopsys EDA tools.
 2. Write 1, write 0, hold and both read operations were verified (6/6 phases PASS); the cell does not flip during read.
