@@ -1,6 +1,6 @@
 # Ex No: 05 - Design & Implementation of 6T SRAM Cell Using Synopsys EDA Tools
 
-**Name:** Sivacharan S  |  **Register No.:** 212225060267  |  **Course:** VLSI Design
+**Name:** Sivacharan S  |  **Register No.:** 212225060267  |  **Course:** 19EC410 - VLSI Design
 
 ## Aim
 To design and implement a 6T SRAM (Static Random-Access Memory) cell using Synopsys EDA tools and verify its functionality through transient analysis simulation.
